@@ -1,3 +1,4 @@
+![logo](https://user-images.githubusercontent.com/526307/181801143-51cf206e-baba-4071-a8fb-37a4ab2ec5de.svg)
 
 
 Welcome to the `2ami` wiki!
