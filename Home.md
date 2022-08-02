@@ -5,8 +5,6 @@ Welcome to the `2ami` wiki!
 
 These pages aim to help you in understanding and using `2ami`.
 
-<img alt="2ami Secure Two Factor Authenticator logo" src="images/logo.svg" width="100%" />
-
 `2ami` is a two factor authenticator for the CLI that stores 2FA secrets in system keyring, avoiding storing them in cleartext on your computer.
 
 OTP Secret keys are saved and retrieved from system keyring at each use, so are not being kept in process active memory if not during operation explicitly requiring them.
