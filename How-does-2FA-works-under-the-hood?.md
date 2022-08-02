@@ -35,9 +35,9 @@ The reason why is called **two** factor authentication is that it prevents the a
 
 Having both password and secret creates 4 cases to examine:
 1. password not leaked, 2FA secret not leaked: 🛡 that's where we want to be!
-2. password leaked, 2FA secret not: the attacker is not able to login
-3. password not leaked, 2FA secret leaked: the attacker is not able to login
-4. password leaked, 2FA secret leaked: the attacker is able to login
+2. password leaked, 2FA secret not: 🛡 the attacker is not able to login
+3. password not leaked, 2FA secret leaked: 🛡 the attacker is not able to login
+4. password leaked, 2FA secret leaked: 🧟 the attacker is able to login
 
 Which is great! The only way an attacker is able to login is by retrieving 2 different piece of information, compare to 1 when we don't use 2FA.
 
