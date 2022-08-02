@@ -15,7 +15,7 @@ Happy to discuss security improvements! :)
 
 **Note:** This software has **not** been security reviewed by a third party.
 
-## Keyring/Keychain encryption
+## Supported secure storages
 
 Enabled secret storage backends are:
 * [macOS Keychain](https://support.apple.com/en-au/guide/keychain-access/welcome/mac)
